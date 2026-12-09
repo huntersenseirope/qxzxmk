@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[paths]
+company_dir = "ColdSoft Technologies"
+app_dir = "equiCast"
+
+db_name = "equiCast.db"
+log_dir = "logs"
+
+[workspace]
+cache_dir = "cache"
+shared_dir = "shared"
+screener_dir = "screener"
+screener_db = "cache.db"
+market_dir = "market"

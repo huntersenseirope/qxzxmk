@@ -1,0 +1,72 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Claude Code local settings
+.claude/
+CLAUDE.local.md
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+build/
+# The Screener listing tool's source, not build output
+!packages/core/tools/screener/build/
+dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+.temp/
+
+# Schemathesis run cache
+.schemathesis/
+.freeze/
+
+# Compiled packages: Nuitka build folders and in-place extension modules, cibuildwheel output
+*.build/
+*.dist/
+*.onefile-build/
+*.pyd
+*.so
+wheelhouse/
+
+# Node (the desktop front end); its build output is covered by dist/ above
+node_modules/
+
+# Playwright traces and screenshots
+test-results/
+test-report/
+
+# Vitest cache
+.vitest/

@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+import pytest
+
+from equicast.screener import _store
+from equicast.screener._store._store import ScreenerStore
+
+
+def test_package_exposes_the_store_lazily() -> None:
+    assert _store.ScreenerStore is ScreenerStore
+    assert _store.__all__ == ["ScreenerStore"]
+
+
+def test_package_rejects_unknown_attributes() -> None:
+    with pytest.raises(AttributeError, match="no attribute 'missing'"):
+        _store.missing  # noqa: B018

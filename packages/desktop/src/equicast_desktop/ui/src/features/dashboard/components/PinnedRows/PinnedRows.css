@@ -1,0 +1,10 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+/* A card is shorter than a page, so its spinner sits close under the heading. */
+.bento .page-loading {
+  padding: 24px 0;
+}
+
+/* The instrument takes the spare room, keeping the figures together on the right. */
+.bento .watchlist-table th:first-child {
+  width: 100%;
+}

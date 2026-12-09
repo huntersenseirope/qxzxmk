@@ -1,0 +1,26 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+wheelhouse/
+*.egg-info/
+
+# Tool caches and reports
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Compiled release build (Nuitka and cibuildwheel; see setup.py)
+*.build/
+*.dist/
+*.onefile-build/
+*.pyd
+*.so

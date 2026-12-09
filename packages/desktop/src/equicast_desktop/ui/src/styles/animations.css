@@ -1,0 +1,13 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+@keyframes cagr-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes cagr-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}

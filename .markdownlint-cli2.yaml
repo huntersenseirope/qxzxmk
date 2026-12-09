@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+config:
+  MD013: false # line length
+  MD024:
+    siblings_only: true # the changelog repeats Added, Changed and Fixed under every release
+  MD033: false # inline HTML
+  MD041: false # first line heading (templates start with a subheading)
+ignores:
+  - "**/dist/**"
+  - "**/.venv/**"
+  - "**/node_modules/**"
+  - "**/.freeze/**"
